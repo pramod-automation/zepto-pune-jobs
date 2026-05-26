@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zepto Pune Packman Partner Onboarding</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #f6f3f9; }
+        .zepto-bg-gradient { background: linear-gradient(135deg, #2b054a 0%, #ff1f6d 100%); }
+    </style>
+</head>
+<body class="text-slate-800 antialiased flex flex-col min-h-screen">
+
+    <div class="bg-slate-900 text-white px-4 py-2 flex justify-between items-center text-xs">
+        <span id="lang-status">📍 Pune Region (Recruitment 2026)</span>
+        <button onclick="toggleLanguage()" class="bg-purple-600 hover:bg-purple-700 px-3 py-1 rounded-md font-bold transition transform active:scale-95 cursor-pointer">
+            🌐 Change Language / भाषा बदलें
+        </button>
+    </div>
+
+    <header class="zepto-bg-gradient text-white text-center py-9 px-4 rounded-b-[2rem] shadow-xl">
+        <div class="inline-flex items-center gap-1.5 bg-white/15 backdrop-blur-xs text-xs uppercase tracking-wider px-3 py-1 rounded-full font-semibold border border-white/10">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+            Zepto Onboarding System
+        </div>
+        <div id="header-mr" class="lang-section">
+            <h1 class="text-2xl md:text-3xl font-bold mt-4 leading-tight px-2">Zepto पुणे अधिकृत भरती: 'Packman' (पॅकर) ऑनलाईन स्लॉट बुकिंग</h1>
+            <p class="text-xs md:text-sm opacity-90 mt-2 max-w-sm mx-auto font-light">कल्याणी नगर, टिंगरे नगर आणि धानोरी डार्क स्टोअर्ससाठी थेट नियुक्ती प्रक्रिया सुरू झाली आहे.</p>
+        </div>
+        <div id="header-hi" class="lang-section hidden">
+            <h1 class="text-2xl md:text-3xl font-bold mt-4 leading-tight px-2">Zepto पुणे आधिकारिक भर्ती: 'Packman' (पैकर) ऑनलाइन स्लॉट बुकिंग</h1>
+            <p class="text-xs md:text-sm opacity-90 mt-2 max-w-sm mx-auto font-light">कल्याणी नगर, टिंगरे नगर और धानोरी डार्क स्टोर्स के लिए सीधी भर्ती प्रक्रिया शुरू हो चुकी है.</p>
+        </div>
+    </header>
+
+    <main class="flex-grow max-w-md mx-auto w-full px-4 py-6 space-y-5">
+
+        <div class="bg-white border-l-4 border-purple-600 rounded-r-xl p-4 shadow-xs">
+            <div id="info-mr" class="lang-section text-xs text-slate-600 leading-relaxed space-y-1">
+                <h3 class="text-purple-900 font-bold text-sm flex items-center gap-1">🏛️ थेट नियुक्ती केंद्र (Pune Region)</h3>
+                <p>पुण्यातील स्थानिक स्टोअर्समधील वाढत्या ऑर्डर्समुळे नवीन पॅकर्सची त्वरित नियुक्ती केली जात आहे. तुमच्या विभागातील ३५० पेक्षा जास्त कर्मचारी दर आठवड्याला उत्तम काम करत आहेत.</p>
+            </div>
+            <div id="info-hi" class="lang-section hidden text-xs text-slate-600 leading-relaxed space-y-1">
+                <h3 class="text-purple-900 font-bold text-sm flex items-center gap-1">🏛️ सीधी भर्ती केंद्र (Pune Region)</h3>
+                <p>पुणे के स्थानीय स्टोर्स में बढ़ती ऑर्डर्स के कारण नए पैकर्स की तुरंत भर्ती की जा रही है. आपके क्षेत्र में ३५० से ज्यादा कर्मचारी हर हफ्ते बेहतरीन काम कर रहे हैं.</p>
+            </div>
+        </div>
+
+        <section class="bg-white rounded-2xl p-5 shadow-xs border border-slate-100 space-y-4">
+            <h2 id="table-title" class="text-sm font-bold text-slate-700 border-b border-slate-100 pb-2">
+                📊 मानधन आणि इन्सेन्टिव्ह तक्ता / सैलरी स्ट्रक्चर
+            </h2>
+            
+            <div id="table-mr" class="lang-section space-y-3.5">
+                <div class="flex items-start gap-3">
+                    <div class="bg-purple-50 p-2 rounded-lg text-purple-600 font-semibold text-sm">01</div>
+                    <div>
+                        <h4 class="font-bold text-xs text-slate-900">शिफ्ट मानधन</h4>
+                        <p class="text-xs text-slate-600 mt-0.5">फक्त ३ तासांच्या विशेष शिफ्टमध्ये <span class="font-bold text-purple-700">₹७५० पर्यंत</span> कमाईची संधी.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3">
+                    <div class="bg-purple-50 p-2 rounded-lg text-purple-600 font-semibold text-sm">02</div>
+                    <div>
+                        <h4 class="font-bold text-xs text-slate-900">वीकली परफॉर्मन्स बोनस</h4>
+                        <p class="text-xs text-slate-600 mt-0.5">दर आठवड्याला <span class="font-bold text-purple-700">₹२,००० पर्यंत</span> अतिरिक्त बोनस लागू.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3">
+                    <div class="bg-purple-50 p-2 rounded-lg text-purple-600 font-semibold text-sm">03</div>
+                    <div>
+                        <h4 class="font-bold text-xs text-slate-900">पेआऊट सायकल</h4>
+                        <p class="text-xs text-slate-600 mt-0.5">कमावलेले पैसे <span class="font-bold text-emerald-600">दर मंगळवारी (Every Tuesday)</span> थेट बँक खात्यात जमा.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="table-hi" class="lang-section hidden space-y-3.5">
+                <div class="flex items-start gap-3">
+                    <div class="bg-purple-50 p-2 rounded-lg text-purple-600 font-semibold text-sm">01</div>
+                    <div>
+                        <h4 class="font-bold text-xs text-slate-900">शिफ्ट की कमाई</h4>
+                        <p class="text-xs text-slate-600 mt-0.5">सिर्फ ३ घंटे की विशेष शिफ्ट में <span class="font-bold text-purple-700">₹७५० तक</span> कमाने का मौका.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3">
+                    <div class="bg-purple-50 p-2 rounded-lg text-purple-600 font-semibold text-sm">02</div>
+                    <div>
+                        <h4 class="font-bold text-xs text-slate-900">वीकली परफॉरमेंस बोनस</h4>
+                        <p class="text-xs text-slate-600 mt-0.5">हर हफ्ते <span class="font-bold text-purple-700">₹२,००० तक</span> अतिरिक्त बोनस लागू.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3">
+                    <div class="bg-purple-50 p-2 rounded-lg text-purple-600 font-semibold text-sm">03</div>
+                    <div>
+                        <h4 class="font-bold text-xs text-slate-900">पेआउट साइकिल</h4>
+                        <p class="text-xs text-slate-600 mt-0.5">कमाई के पैसे <span class="font-bold text-emerald-600">हर मंगलवार (Every Tuesday)</span> सीधे बैंक खाते में जमा.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-slate-950 text-slate-200 p-4 rounded-xl shadow-sm space-y-2.5">
+            <h3 id="rules-title" class="font-bold text-xs text-pink-400">⚙️ सिस्टीम ऑपरेशन्स नियम / नियम और शर्तें:</h3>
+            <ul id="rules-mr" class="lang-section text-[11px] space-y-1.5 opacity-90 list-disc list-inside pl-1">
+                <li>नियुक्त वेळेत गैरहजेरी (No Shows) प्रमाण २ पेक्षा कमी असावे.</li>
+                <li>पॅकिंगमधील अचूकता टिकवून ठेवणे आवश्यक (Defect Rate Under 1.2%).</li>
+                <li>जॉइनिंगसाठी कोणत्याही पूर्व अनुभवोंची अट नाही.</li>
+            </ul>
+            <ul id="rules-hi" class="lang-section hidden text-[11px] space-y-1.5 opacity-90 list-disc list-inside pl-1">
+                <li>ड्यूटी के समय गैरहाजिरी (No Shows) २ से कम होनी चाहिए.</li>
+                <li>पैकिंग में सटीकता होना जरूरी है (Defect Rate Under 1.2%).</li>
+                <li>जॉइनिंग के लिए किसी भी पुराने अनुभव की आवश्यकता नहीं है.</li>
+            </ul>
+        </section>
+
+        <section class="bg-white p-5 rounded-2xl shadow-md border border-purple-100 text-center space-y-4">
+            <div id="cta-text-mr" class="lang-section">
+                <span class="inline-block bg-purple-50 text-purple-700 text-[10px] font-bold px-2.5 py-0.5 rounded-full border border-purple-200">Automated Slot Allocation</span>
+                <h3 class="text-base font-bold mt-2 text-slate-900">तुमचा ऑनबोर्डिंग स्लॉट सुरक्षित करा</h3>
+                <p class="text-xs text-slate-500 mt-1">खालील बटणावर क्लिक करताच तुमची प्रोफाईल सिस्टीमशी जोडली जाईल आणि अधिकृत फॉर्म ओपन होईल.</p>
+            </div>
+            <div id="cta-text-hi" class="lang-section hidden">
+                <span class="inline-block bg-purple-50 text-purple-700 text-[10px] font-bold px-2.5 py-0.5 rounded-full border border-purple-200">Automated Slot Allocation</span>
+                <h3 class="text-base font-bold mt-2 text-slate-900">अपना ऑनबोर्डिंग स्लॉट सुरक्षित करें</h3>
+                <p class="text-xs text-slate-500 mt-1">नीचे दिए गए बटन पर क्लिक करते ही आपकी प्रोफाइल सिस्टम से जुड़ जाएगी और फॉर्म ओपन होगा.</p>
+            </div>
+
+            <button onclick="processApplication()" class="w-full zepto-bg-gradient text-white py-4 px-6 rounded-xl font-bold text-sm shadow-lg hover:opacity-95 active:scale-[0.99] transition transform cursor-pointer tracking-wide uppercase">
+                🚀 <span id="btn-text">स्लॉट बुक करा / अर्ज करा (Apply Now)</span>
+            </button>
+            
+            <p class="text-[10px] text-slate-400">सिस्टीम ॲक्टिव्हेशन आयडी / एक्टिवेशन आईडी: <span class="font-mono font-bold text-slate-600">08BC38</span></p>
+        </section>
+
+    </main>
+
+    <div id="toast-mr" class="toast-msg fixed bottom-8 left-1/2 transform -translate-x-1/2 bg-slate-900 text-white text-xs px-5 py-3 rounded-full shadow-2xl opacity-0 transition-opacity duration-300 pointer-events-none font-medium">
+        ✓ स्टोअर अलॉकेशन कोड (08BC38) ॲक्टिव्हेट झाला!
+    </div>
+    <div id="toast-hi" class="toast-msg fixed bottom-8 left-1/2 transform -translate-x-1/2 bg-slate-900 text-white text-xs px-5 py-3 rounded-full shadow-2xl opacity-0 transition-opacity duration-300 pointer-events-none font-medium hidden">
+        ✓ स्टोर अलोकेशन कोड (08BC38) एक्टिवेट हो गया है!
+    </div>
+
+    <footer class="text-center py-5 text-[10px] text-slate-400 border-t border-slate-200/60 mt-auto bg-white">
+        Zepto HRMS Network, Pune Region © 2026.
+    </footer>
+
+    <script>
+        var currentLang = "mr";
+
+        function toggleLanguage() {
+            if (currentLang === "mr") {
+                currentLang = "hi";
+                document.getElementById("lang-status").innerText = "📍 Pune Region (Recruitment 2026)";
+                document.getElementById("btn-text").innerText = "स्लॉट बुक करें / अप्लाई करें (Apply Now)";
+            } else {
+                currentLang = "mr";
+                document.getElementById("lang-status").innerText = "📍 Pune Region (Recruitment 2026)";
+                document.getElementById("btn-text").innerText = "स्लॉट बुक करा / अर्ज करा (Apply Now)";
+            }
+
+            // Toggle Visibility of Elements
+            document.querySelectorAll(".lang-section").forEach(el => el.classList.add("hidden"));
+            document.getElementById("header-" + currentLang).classList.remove("hidden");
+            document.getElementById("info-" + currentLang).classList.remove("hidden");
+            document.getElementById("table-" + currentLang).classList.remove("hidden");
+            document.getElementById("rules-" + currentLang).classList.remove("hidden");
+            document.getElementById("cta-text-" + currentLang).classList.remove("hidden");
+        }
+
+        function processApplication() {
+            var systemCode = "08BC38";
+            var officialOnboardingUrl = "https://zeptohrms.onelink.me/b4Xz/envw4m8d";
+            
+            navigator.clipboard.writeText(systemCode).then(function() {
+                // Hide all toasts first
+                document.querySelectorAll(".toast-msg").forEach(t => t.classList.add("opacity-0"));
+                
+                // Show specific language toast
+                var activeToast = document.getElementById("toast-" + currentLang);
+                activeToast.classList.remove("hidden", "opacity-0");
+                activeToast.classList.add("opacity-100");
+                
+                setTimeout(function() {
+                    activeToast.classList.remove("opacity-100");
+                    activeToast.classList.add("opacity-0");
+                    window.open(officialOnboardingUrl, "_blank");
+                }, 1000);
+            }).catch(function() {
+                window.open(officialOnboardingUrl, "_blank");
+            });
+        }
+    </script>
+</body>
+</html>
